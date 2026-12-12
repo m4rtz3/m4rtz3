@@ -157,16 +157,12 @@ class Giovanna:
 ## 📊 `git status`
 
 <p align="center">
-  <img src="./profile/stats.svg" height="170" alt="Estatísticas do GitHub"/>
-  <img src="./profile/top-langs.svg" height="170" alt="Linguagens mais usadas"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=m4rtz3&show_icons=true&icon_color=66FCF1&bg_color=2D2B55&title_color=FAD000&text_color=C5C6C7&hide_border=true&locale=pt-br" height="170" alt="Estatísticas do GitHub"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=m4rtz3&layout=compact&langs_count=8&bg_color=2D2B55&title_color=FAD000&text_color=C5C6C7&hide_border=true&locale=pt-br" height="170" alt="Linguagens mais usadas"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=m4rtz3&background=2D2B55&ring=FAD000&fire=FAD000&currStreakLabel=FAD000&sideLabels=C5C6C7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B362FF&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
-</p>
-
-<p align="center">
-  <img src="./profile/snake.svg" width="100%" alt="Cobrinha comendo as contribuições"/>
 </p>
 
 ---
